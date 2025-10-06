@@ -8,11 +8,7 @@ function App() {
   const [user, setUser] = useState(null);
 
   const authData = useContext(AuthContext);
-  // console.log(authData.employees);
   console.log(authData.employees);
-  console.log(authData.employees);
-  console.log(authData.employees);
-  console.log(authData);
 
   useEffect(() => {
     if (authData) {
@@ -24,7 +20,7 @@ function App() {
   }, [authData]);
 
   const handleLogin = (email, password) => {
-    if (email == "admin@me.com" && password == "123") {
+    if (email == "admin@me.com" && password == "234") {
       setUser("admin");
       localStorage.setItem("loggedInUser", JSON.stringify({ role: "admin" }));
     } else if (
