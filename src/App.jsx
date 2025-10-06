@@ -14,13 +14,13 @@ function App() {
     if (authData) {
       const loggedInUser = localStorage.getItem("loggedInUser");
       if (loggedInUser) {
-        setUser(loggedInUser.role);
+        setUser(loggedInUser.role)
       }
     }
   }, [authData]);
 
   const handleLogin = (email, password) => {
-    if (email == "admin@me.com" && password == "234") {
+    if (email == "admin@me.com" && password == "123") {
       setUser("admin");
       localStorage.setItem("loggedInUser", JSON.stringify({ role: "admin" }));
     } else if (
