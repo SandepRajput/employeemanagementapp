@@ -9,6 +9,8 @@ function App() {
 
   const authData = useContext(AuthContext);
   // console.log(authData.employees);
+  console.log(authData.employees);
+  console.log(authData.employees);
 
   useEffect(() => {
     if (authData) {
